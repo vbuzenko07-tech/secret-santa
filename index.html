@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Secret Santa — Новорічна майстерня</title>
+
+    <!-- Підключення шрифтів -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Підключення CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- СНІГ -->
+
+    <div class="snow-container" id="snow"></div>
+
+
+    <!-- НАВІГАЦІЯ -->
+
+    <header class="header">
+
+        <div class="container nav">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">🎄</span>
+                <span>SECRET<span class="logo-gold">SANTA</span></span>
+            </a>
+
+            <nav class="navigation">
+
+                <a href="#about">Про проєкт</a>
+
+                <a href="#statistics">Статистика</a>
+
+                <a href="#gifts">Подарунки</a>
+
+                <a href="#add-gift">Додати ідею</a>
+
+            </nav>
+
+            <a href="#gifts" class="nav-button">
+                Обрати подарунок
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ГОЛОВНИЙ ЕКРАН -->
+
+    <section class="hero" id="about">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-label">
+                ✦ CHRISTMAS SPECIAL ✦
+            </div>
+
+            <p class="hero-overline">
+                ЧАС ДЛЯ МАЛЕНЬКИХ ДИВ
+            </p>
+
+            <h1>
+                Знайди свій<br>
+                <span>різдвяний сюрприз</span>
+            </h1>
+
+            <p class="hero-description">
+                27 учасників, 27 подарунків і безліч щасливих моментів.
+                Ласкаво просимо до нашої новорічної майстерні,
+                де навіть маленький подарунок може створити велике диво.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#gifts" class="button button-gold">
+                    Переглянути подарунки
+                    <span>→</span>
+                </a>
+
+                <a href="#add-gift" class="button button-outline">
+                    Додати власну ідею
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>🎁 27 УЧАСНИКІВ</span>
+                <span>✦</span>
+                <span>💰 БЮДЖЕТ ДО 100 ГРН</span>
+                <span>✦</span>
+                <span>🎄 НОВОРІЧНА МАГІЯ</span>
+                <p id="stats" class="stats-summary">
+    Ідей: 27, готово: 0
+</p>
+            </div>
+
+        </div>
+
+        <div class="hero-decoration hero-decoration-left">✳</div>
+        <div class="hero-decoration hero-decoration-right">❄</div>
+
+    </section>
+
+
+    <!-- ПРО ПРОЄКТ -->
+
+    <section class="intro-section">
+
+        <div class="container intro-content">
+
+            <div class="intro-icon">
+                🎅
+            </div>
+
+            <div>
+
+                <span class="section-label">
+                    OUR CHRISTMAS TRADITION
+                </span>
+
+                <h2>
+                    Трохи магії,<br>
+                    багато подарунків
+                </h2>
+
+                <p>
+                    Таємний Санта — це новорічна традиція,
+                    у якій кожен учасник готує сюрприз для іншої людини.
+                    Ніхто заздалегідь не знає, від кого отримає подарунок.
+                    Наше завдання — зробити підготовку простою,
+                    цікавою та доступною для кожного.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- СТАТИСТИКА -->
+
+    <section class="statistics-section" id="statistics">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    CHRISTMAS NUMBERS
+                </span>
+
+                <h2>Наша майстерня</h2>
+
+                <p>
+                    Стеж за підготовкою подарунків у реальному часі
+                </p>
+
+            </div>
+
+
+            <div class="statistics-grid">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">🎁</div>
+
+                    <span class="stat-number" id="total-count">
+                        27
+                    </span>
+
+                    <span class="stat-title">
+                        Усього ідей
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">✨</div>
+
+                    <span class="stat-number" id="ready-count">
+                        0
+                    </span>
+
+                    <span class="stat-title">
+                        Готових подарунків
+                    </span>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon">🎄</div>
+
+                    <span class="stat-number" id="remaining-count">
+                        27
+                    </span>
+
+                    <span class="stat-title">
+                        Ще готуються
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ДОДАВАННЯ ПОДАРУНКА -->
+
+    <section class="add-section" id="add-gift">
+
+        <div class="container">
+
+            <div class="add-panel">
+
+                <div class="add-panel-heading">
+
+                    <div class="add-icon">🎀</div>
+
+                    <div>
+
+                        <span class="section-label">
+                            YOUR IDEA
+                        </span>
+
+                        <h2>Додай трохи новорічної магії</h2>
+
+                        <p>
+                            Маєш цікаву ідею подарунка?
+                            Додай її до нашої колекції!
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <form id="gift-form">
+
+                    <div class="form-grid">
+
+                        <div class="form-field">
+
+                            <label for="gift-name">
+                                Назва подарунка
+                            </label>
+
+                            <input
+                                type="text"
+                                id="gift-name"
+                                placeholder="Наприклад, Новорічна чашка"
+                                maxlength="70"
+                            >
+
+                        </div>
+
+
+                        <div class="form-field">
+
+                            <label for="gift-price">
+                                Вартість, грн
+                            </label>
+
+                            <input
+                                type="number"
+                                id="gift-price"
+                                placeholder="До 100 грн"
+                                min="0.01"
+                                max="100"
+                                step="0.01"
+                            >
+
+                        </div>
+
+
+                        <button type="submit" class="button button-green">
+                            + Додати ідею
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <div id="message" aria-live="polite"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- КАТАЛОГ ПОДАРУНКІВ -->
+
+    <section class="gifts-section" id="gifts">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    THE GIFT COLLECTION
+                </span>
+
+                <h2>Колекція подарунків</h2>
+
+                <p>
+                    27 ідей, які можуть подарувати комусь гарний настрій
+                </p>
+
+            </div>
+
+
+            <!-- ПОШУК І ФІЛЬТРИ -->
+
+            <div class="filter-panel">
+
+                <div class="filter-field search-field">
+
+                    <label for="gift-search">
+                        🔎 Пошук подарунка
+                    </label>
+
+                    <input
+                        type="search"
+                        id="gift-search"
+                        placeholder="Введи назву подарунка..."
+                    >
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="gift-state">
+                        Стан подарунка
+                    </label>
+
+                    <select id="gift-state">
+
+                        <option value="all">
+                            Усі подарунки
+                        </option>
+
+                        <option value="ready">
+                            Готові
+                        </option>
+
+                        <option value="pending">
+                            Ще готуються
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filter-field">
+
+                    <label for="gift-order">
+                        Сортування
+                    </label>
+
+                    <select id="gift-order">
+
+                        <option value="asc">
+                            Від дешевших
+                        </option>
+
+                        <option value="desc">
+                            Від дорожчих
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- РЕЗУЛЬТАТ ПОШУКУ -->
+
+            <div class="catalog-toolbar">
+
+                <p id="visible-count">
+                    Знайдено подарунків: 27
+                </p>
+
+                <button
+                    type="button"
+                    id="random-gift"
+                    class="random-button"
+                >
+                    🎲 Обрати випадкову ідею
+                </button>
+
+            </div>
+
+
+            <!-- СПИСОК -->
+
+            <ul id="gift-list" class="gift-grid">
+
+                <!-- Картки додаються через jQuery -->
+
+            </ul>
+
+
+            <div class="catalog-footer">
+                <span>✦</span>
+                Кожен подарунок — це маленька історія
+                <span>✦</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- НОВОРІЧНЕ ПОБАЖАННЯ -->
+
+    <section class="wishes-section">
+
+        <div class="container wishes-content">
+
+            <div class="wishes-decoration">❄</div>
+
+            <span class="section-label">
+                MERRY CHRISTMAS
+            </span>
+
+            <h2>
+                Найкращий подарунок —<br>
+                це увага та турбота
+            </h2>
+
+            <p>
+                Нехай цей Новий рік принесе багато приємних сюрпризів,
+                щирих посмішок та незабутніх моментів!
+            </p>
+
+            <div class="wishes-emoji">
+                🎄 ✨ 🎁
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#" class="logo">
+                🎄 SECRET<span class="logo-gold">SANTA</span>
+            </a>
+
+            <p>
+                Практична робота з бібліотекою jQuery
+            </p>
+
+            <span class="footer-year">
+                © 2026 · Новорічна майстерня
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ПІДКЛЮЧЕННЯ JQUERY -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Власний JavaScript -->
+
+    <script src="app.js"></script>
+
+</body>
+</html>
